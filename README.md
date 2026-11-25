@@ -58,6 +58,17 @@
 | [10](https://wikieden.github.io/robot-architecture/lessons/10-safety-and-cases.html) | 安全、可靠性与五类整机案例 | 越往下越不靠软件；能减速就别断电 | [GIF](https://wikieden.github.io/robot-architecture/animations/10-safety-states.gif) · [▶ 交互](https://wikieden.github.io/robot-architecture/animations/10-safety-states.html) | A28–A30 | 已写，待讲 |
 | [附录](https://wikieden.github.io/robot-architecture/lessons/appendix-glossary.html) | 缩写与术语表 | 全书缩写按领域分表 | — | — | 完成 |
 
+## 联系与合作
+
+欢迎来信：<wikieden@gmail.com>。可以合作的方向：
+
+- 讲义勘误与建议
+- 课程 / 企业内训
+- 内容合作与转载授权
+- 赞助本系列持续更新
+
+赞助请发邮件联系。
+
 ---
 
 本仓库由私有学习仓库里的脚本 `tools/publish-transformer/build.py` 自动生成，内容摘自讲义目录，不要直接修改这里的文件。
