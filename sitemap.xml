@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+<url><loc>https://wikieden.github.io/robot-architecture/animations/01-layered-loops.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/02-two-link-ik.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/03-gear-ratio.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/04-time-sync.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/05-bus-cycle.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/06-impedance.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/07-ros2-qos.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/08-latency-budget.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/09-domain-randomization.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/10-safety-states.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/n02-lipm-walking.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/n02-momentum-observer.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/n03-rrt-connect.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/animations/n03-time-param.html</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/01-layered-loops.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/02-kinematics.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/03-actuators.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/04-sensors.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/05-electrical-compute.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/06-low-level-control.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/07-ros2-middleware.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/08-autonomy-stack.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/09-sim-data-deploy.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/10-safety-and-cases.html</loc><lastmod>2026-11-21</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/appendix-glossary.html</loc><lastmod>2026-11-15</lastmod></url>
+<url><loc>https://wikieden.github.io/robot-architecture/lessons/</loc></url>
+<url><loc>https://wikieden.github.io/robot-architecture/review.html</loc><lastmod>2026-11-06</lastmod></url>
+</urlset>

@@ -1,6 +1,22 @@
 <!doctype html>
 <html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>第 6 章 · 底层控制：电流环 → 速度环 → 位置环，再到阻抗与全身控制 · 机器人软硬件架构</title>
+<meta name="description" content="关节是怎么&quot;听话&quot;的？为什么控制器要一层套一层？位置控制、阻抗控制、力矩控制有什么区别？人形机器人怎么同时管几十个关节还不摔倒？">
+<link rel="canonical" href="https://wikieden.github.io/robot-architecture/lessons/06-low-level-control.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="第 6 章 · 底层控制：电流环 → 速度环 → 位置环，再到阻抗与全身控制 · 机器人软硬件架构">
+<meta property="og:description" content="关节是怎么&quot;听话&quot;的？为什么控制器要一层套一层？位置控制、阻抗控制、力矩控制有什么区别？人形机器人怎么同时管几十个关节还不摔倒？">
+<meta property="og:url" content="https://wikieden.github.io/robot-architecture/lessons/06-low-level-control.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-architecture/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="第 6 章 · 底层控制：电流环 → 速度环 → 位置环，再到阻抗与全身控制 · 机器人软硬件架构">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-architecture/og.png">
+<meta name="twitter:title" content="第 6 章 · 底层控制：电流环 → 速度环 → 位置环，再到阻抗与全身控制 · 机器人软硬件架构">
+<meta name="twitter:description" content="关节是怎么&quot;听话&quot;的？为什么控制器要一层套一层？位置控制、阻抗控制、力矩控制有什么区别？人形机器人怎么同时管几十个关节还不摔倒？">
 <script>(function(){try{var d=document.documentElement,t=localStorage.getItem("ab-theme"),f=localStorage.getItem("ab-fs");if(t)d.dataset.theme=t;if(f)d.dataset.fs=f}catch(e){}})();</script>
 <style>:root{--sans:-apple-system,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Helvetica Neue",sans-serif;--serif:"Songti SC","Noto Serif SC","Source Han Serif SC","STSong",Georgia,serif;--mono:"SF Mono","JetBrains Mono",Menlo,Consolas,monospace}
 :root{--bg:#f7f5ef;--fg:#1c1b19;--mute:#6b665c;--line:#e2dccf;--card:#fffdf8;--acc:#a8432a;--acc2:#2b5f8a;--code:#efebe1;--quote:#f1ece0;--fs:16px}
