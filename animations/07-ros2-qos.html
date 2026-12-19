@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/robot-architecture/animations/07-ros2-qos.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ROS 2 QoS 动画</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统：《机器人软硬件架构》第 7 章 · 软件框架：ROS 2、中间件与实时系统的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/robot-architecture/animations/07-ros2-qos.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统 · 机器人软硬件架构">
+<meta property="og:description" content="ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统：《机器人软硬件架构》第 7 章 · 软件框架：ROS 2、中间件与实时系统的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/robot-architecture/animations/07-ros2-qos.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-architecture/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统 · 机器人软硬件架构">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-architecture/og.png">
+<meta name="twitter:title" content="ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统 · 机器人软硬件架构">
+<meta name="twitter:description" content="ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统：《机器人软硬件架构》第 7 章 · 软件框架：ROS 2、中间件与实时系统的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统","url":"https://wikieden.github.io/robot-architecture/animations/07-ros2-qos.html","description":"ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统：《机器人软硬件架构》第 7 章 · 软件框架：ROS 2、中间件与实时系统的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/robot-architecture/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"机器人软硬件架构","item":"https://wikieden.github.io/robot-architecture/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/robot-architecture/animations/"},{"@type":"ListItem","position":4,"name":"ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统"}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ROS 2 QoS 动画 · 软件框架：ROS 2、中间件与实时系统 · 机器人软硬件架构</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 7 章 · QoS：差网络下 RELIABLE 越积越旧，BEST_EFFORT 丢包但新鲜</h1>
 <p class="sub">配套讲义：<a href="../lessons/07-ros2-middleware.html">第 7 章 · 软件框架：ROS 2、中间件与实时系统</a>。相机每个时刻发 1 条；Wi-Fi 链路每时刻最多发 1.25 次，每次以丢包率 p 丢失。</p>

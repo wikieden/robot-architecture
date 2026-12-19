@@ -1,6 +1,22 @@
 <!doctype html>
-<html lang="zh"><head><link rel="canonical" href="https://wikieden.github.io/robot-architecture/animations/04-time-sync.html"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>时间同步动画</title><link rel="stylesheet" href="anim.css"></head>
+<html lang="zh"><head><meta name="description" content="时间同步动画 · 传感器：知道自己在哪，看见外面的世界：《机器人软硬件架构》第 4 章 · 传感器：知道自己在哪，看见外面的世界的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<link rel="canonical" href="https://wikieden.github.io/robot-architecture/animations/04-time-sync.html">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="wikieden">
+<meta property="og:title" content="时间同步动画 · 传感器：知道自己在哪，看见外面的世界 · 机器人软硬件架构">
+<meta property="og:description" content="时间同步动画 · 传感器：知道自己在哪，看见外面的世界：《机器人软硬件架构》第 4 章 · 传感器：知道自己在哪，看见外面的世界的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<meta property="og:url" content="https://wikieden.github.io/robot-architecture/animations/04-time-sync.html">
+<meta property="og:locale" content="zh_CN">
+<meta property="og:image" content="https://wikieden.github.io/robot-architecture/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="时间同步动画 · 传感器：知道自己在哪，看见外面的世界 · 机器人软硬件架构">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://wikieden.github.io/robot-architecture/og.png">
+<meta name="twitter:title" content="时间同步动画 · 传感器：知道自己在哪，看见外面的世界 · 机器人软硬件架构">
+<meta name="twitter:description" content="时间同步动画 · 传感器：知道自己在哪，看见外面的世界：《机器人软硬件架构》第 4 章 · 传感器：知道自己在哪，看见外面的世界的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"LearningResource","name":"时间同步动画 · 传感器：知道自己在哪，看见外面的世界","url":"https://wikieden.github.io/robot-architecture/animations/04-time-sync.html","description":"时间同步动画 · 传感器：知道自己在哪，看见外面的世界：《机器人软硬件架构》第 4 章 · 传感器：知道自己在哪，看见外面的世界的可交互动画，可以播放自动演示、单步推进、拖动参数看结果怎么变。","learningResourceType":"interactive simulation","inLanguage":"zh-CN","isPartOf":{"@id":"https://wikieden.github.io/robot-architecture/#book"},"author":{"@id":"https://wikieden.github.io/#person"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"讲义书合集","item":"https://wikieden.github.io/ai-books/"},{"@type":"ListItem","position":2,"name":"机器人软硬件架构","item":"https://wikieden.github.io/robot-architecture/"},{"@type":"ListItem","position":3,"name":"动画","item":"https://wikieden.github.io/robot-architecture/animations/"},{"@type":"ListItem","position":4,"name":"时间同步动画 · 传感器：知道自己在哪，看见外面的世界"}]}]}</script><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>时间同步动画 · 传感器：知道自己在哪，看见外面的世界 · 机器人软硬件架构</title><link rel="stylesheet" href="anim.css"></head>
 <body><main>
 <h1>第 4 章 · 时间同步：延迟 Δt 让抓取差 v·Δt</h1>
 <p class="sub">配套讲义：<a href="../lessons/04-sensors.html">第 4 章 · 传感器：知道自己在哪，看见外面的世界</a>。传送带 0.5 m/s，相机每 0.4 s 拍一张，图片晚 Δt 才到机器人手里，机器人收到就去抓。</p>
