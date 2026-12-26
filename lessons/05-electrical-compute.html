@@ -375,10 +375,10 @@ CAN 挨个点名，EtherCAT 一帧走全场；急停走硬线，不走软件。<
 <h3 id="_11">代码对照：把本章的数字用代码算一遍</h3>
 <blockquote>
 <p>用 Python + NumPy（Numerical Python：数值 / Python）把讲义里讲过的数算一遍，不算练习题。代码在仓库本地 <code>robot-system-architecture/solutions/chapter-code/ch05_electrical_compute.py</code>，配套测试 <code>tests/test_ch05.py</code>，notebook 在 <code>notebooks/ch05_electrical_compute.ipynb</code>。Mac 上直接能跑，不需要 GPU：</p>
-<p><code>bash  
-cd robot-system-architecture/solutions/chapter-code  
-uv run python ch05_electrical_compute.py   # 一步一步打印  
-uv run pytest tests/test_ch05.py</code></p>
+<pre><code class="language-bash">cd robot-system-architecture/solutions/chapter-code
+uv run python ch05_electrical_compute.py   # 一步一步打印
+uv run pytest tests/test_ch05.py
+</code></pre>
 </blockquote>
 <p><strong>讲义 ↔ 代码</strong>（EtherCAT 300 字节、30 个从站、电池 48 V × 10 Ah 是编的）：</p>
 <table>
